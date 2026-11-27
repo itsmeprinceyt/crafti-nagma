@@ -3,8 +3,8 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/:path*",
-      "destination": "https://www.craftinagma.com/:path*",
+      "source": "/(.*)",
+      "destination": "https://www.craftinagma.com/$1",
       "permanent": true
     }
   ]
